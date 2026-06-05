@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Fun Zone - Greeting, Gratitude, Leave-Taking, & Apology</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Fredoka+One&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .font-kids {
+            font-family: 'Fredoka One', cursive;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c7d2fe;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #818cf8;
+        }
+    </style>
+</head>
+<body class="bg-indigo-50 min-h-screen flex flex-col justify-between">
+
+    <!-- Top Navigation -->
+    <nav class="bg-white shadow-md border-b-4 border-indigo-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-indigo-600 font-kids text-2xl tracking-wider flex items-center gap-2">
+                        <svg class="w-8 h-8 text-indigo-500 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                        ENG-FUN CLASS VII
+                    </span>
+                </div>
+                <div class="flex items-center space-x-2 md:space-x-4">
+                    <button onclick="switchSection('home')" class="nav-btn px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-indigo-100 hover:text-indigo-700 transition" id="nav-home">Beranda</button>
+                    <button onclick="switchSection('materi')" class="nav-btn px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-indigo-100 hover:text-indigo-700 transition" id="nav-materi">Materi</button>
+                    <button onclick="switchSection('game')" class="nav-btn px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-indigo-100 hover:text-indigo-700 transition" id="nav-game">Game Tebak Situasi</button>
+                    <button onclick="switchSection('kuis')" class="nav-btn px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-indigo-100 hover:text-indigo-700 transition" id="nav-kuis">Kuis HOTS</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="flex-grow max-w-7xl w-full mx-auto p-4 sm:p-6 lg:p-8">
+
+        <!-- ================= SECTION: HOME ================= -->
+        <section id="sec-home" class="space-y-8 animate-fade-in">
+            <div class="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 rounded-3xl p-6 md:p-12 text-white shadow-xl relative overflow-hidden">
+                <div class="absolute right-0 bottom-0 opacity-10 transform translate-x-12 translate-y-12">
+                    <svg class="w-96 h-96" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"></path></svg>
+                </div>
+                <div class="relative z-10 max-w-2xl">
+                    <span class="bg-white/20 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full text-white">English SMP Kelas VII</span>
+                    <h1 class="text-3xl md:text-5xl font-kids mt-4 leading-tight">Interpersonal Communication Skills!</h1>
+                    <p class="mt-4 text-indigo-50 text-sm md:text-base leading-relaxed">
+                        Selamat datang di petualangan seru belajar Bahasa Inggris! Di sini kita akan belajar cara menyapa (*Greeting*), berpamitan (*Leave-taking*), berterima kasih (*Gratitude*), dan meminta maaf (*Apology*) dengan cara yang menyenangkan dan interaktif!
+                    </p>
+                    <div class="mt-8 flex flex-wrap gap-4">
+                        <button onclick="switchSection('materi')" class="bg-white text-indigo-600 font-bold px-6 py-3 rounded-full hover:bg-indigo-50 shadow-lg hover:scale-105 transition duration-200">
+                            Mulai Belajar 🚀
+                        </button>
+                        <button onclick="switchSection('game')" class="bg-indigo-700 hover:bg-indigo-800 text-white font-bold px-6 py-3 rounded-full shadow-lg hover:scale-105 transition duration-200">
+                            Main Game Tebak Situasi 🎮
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div onclick="openMateri('greeting')" class="bg-white p-6 rounded-2xl border-b-8 border-emerald-500 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+                    <div class="bg-emerald-100 w-12 h-12 rounded-xl flex items-center justify-center text-emerald-600 font-kids text-xl mb-4">👋</div>
+                    <h3 class="font-kids text-lg text-slate-800">Greetings</h3>
+                    <p class="text-xs text-slate-500 mt-2">Belajar menyapa guru, teman, dan orang baru secara formal & informal.</p>
+                </div>
+                <!-- Card 2 -->
+                <div onclick="openMateri('leave')" class="bg-white p-6 rounded-2xl border-b-8 border-sky-500 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+                    <div class="bg-sky-100 w-12 h-12 rounded-xl flex items-center justify-center text-sky-600 font-kids text-xl mb-4">🏃‍♂️</div>
+                    <h3 class="font-kids text-lg text-slate-800">Leave-taking</h3>
+                    <p class="text-xs text-slate-500 mt-2">Cara berpamitan yang sopan ketika ingin mengakhiri obrolan.</p>
+                </div>
+                <!-- Card 3 -->
+                <div onclick="openMateri('gratitude')" class="bg-white p-6 rounded-2xl border-b-8 border-amber-500 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+                    <div class="bg-amber-100 w-12 h-12 rounded-xl flex items-center justify-center text-amber-600 font-kids text-xl mb-4">💖</div>
+                    <h3 class="font-kids text-lg text-slate-800">Gratitude</h3>
+                    <p class="text-xs text-slate-500 mt-2">Ungkapan rasa terima kasih dan bagaimana meresponsnya dengan baik.</p>
+                </div>
+                <!-- Card 4 -->
+                <div onclick="openMateri('apology')" class="bg-white p-6 rounded-2xl border-b-8 border-rose-500 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+                    <div class="bg-rose-100 w-12 h-12 rounded-xl flex items-center justify-center text-rose-600 font-kids text-xl mb-4">🙏</div>
+                    <h3 class="font-kids text-lg text-slate-800">Apology</h3>
+                    <p class="text-xs text-slate-500 mt-2">Bagaimana cara mengakui kesalahan dan meminta maaf secara tulus.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= SECTION: MATERI (TAB-BASED) ================= -->
+        <section id="sec-materi" class="hidden space-y-6">
+            <div class="flex flex-wrap justify-center gap-2 md:gap-4 mb-6">
+                <button onclick="openMateri('greeting')" id="tab-greeting" class="materi-tab px-5 py-3 rounded-full font-bold text-sm shadow transition duration-200">👋 Greeting</button>
+                <button onclick="openMateri('leave')" id="tab-leave" class="materi-tab px-5 py-3 rounded-full font-bold text-sm shadow transition duration-200">🏃 Leave-taking</button>
+                <button onclick="openMateri('gratitude')" id="tab-gratitude" class="materi-tab px-5 py-3 rounded-full font-bold text-sm shadow transition duration-200">💖 Gratitude</button>
+                <button onclick="openMateri('apology')" id="tab-apology" class="materi-tab px-5 py-3 rounded-full font-bold text-sm shadow transition duration-200">🙏 Apology</button>
+            </div>
+
+            <!-- Content Area for Materi -->
+            <div class="bg-white rounded-3xl p-6 md:p-8 shadow-lg border border-indigo-100">
+                <div id="materi-content">
+                    <!-- Dinamis terisi melalui JavaScript -->
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= SECTION: GAME (TEBAK SITUASI) ================= -->
+        <section id="sec-game" class="hidden space-y-6">
+            <div class="bg-white rounded-3xl p-6 md:p-8 shadow-lg max-w-3xl mx-auto border border-indigo-100">
+                <div class="text-center mb-6">
+                    <span class="bg-amber-100 text-amber-800 font-bold text-xs uppercase px-3 py-1 rounded-full">Mini-Game</span>
+                    <h2 class="text-3xl font-kids text-slate-800 mt-2">🔍 Situational Guessing Game</h2>
+                    <p class="text-sm text-slate-500 mt-2">Baca situasinya, lihat ilustrasi, lalu pilih tindakan/kalimat yang paling tepat sesuai konteks sosialnya!</p>
+                </div>
+
+                <!-- Game Container -->
+                <div id="game-container" class="space-y-6">
+                    <!-- Status bar -->
+                    <div class="flex justify-between items-center text-sm font-semibold text-slate-600 bg-slate-50 p-3 rounded-xl">
+                        <span>Skor: <span id="game-score" class="text-indigo-600 font-bold">0</span></span>
+                        <span>Level: <span id="game-level" class="text-indigo-600 font-bold">1/3</span></span>
+                    </div>
+
+                    <!-- Question Card -->
+                    <div class="bg-indigo-50 p-6 rounded-2xl border border-indigo-100 space-y-4">
+                        <div class="flex justify-center">
+                            <!-- SVG Avatar Dynamic Illustration -->
+                            <div id="game-visual" class="w-32 h-32 bg-white rounded-full flex items-center justify-center shadow-md text-5xl">
+                                🏫
+                            </div>
+                        </div>
+                        <p id="game-situation" class="text-slate-800 font-medium text-center text-base md:text-lg leading-relaxed bg-white p-4 rounded-xl shadow-sm">
+                            <!-- Situasi di-load oleh JS -->
+                        </p>
+                    </div>
+
+                    <!-- Options Grid -->
+                    <div id="game-options" class="grid grid-cols-1 gap-3">
+                        <!-- Pilihan tombol di-load oleh JS -->
+                    </div>
+
+                    <!-- Feedback Area -->
+                    <div id="game-feedback" class="hidden p-4 rounded-xl text-center font-semibold text-sm transition-all duration-300">
+                        <!-- Benar / Salah Feedback -->
+                    </div>
+
+                    <!-- Action Button -->
+                    <div class="text-center">
+                        <button id="btn-next-game" onclick="nextGameLevel()" class="hidden bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-6 py-3 rounded-full shadow-lg transition duration-200">
+                            Lanjut Level Berikutnya ➡️
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Game Complete Screen -->
+                <div id="game-complete" class="hidden text-center py-12 space-y-6">
+                    <div class="text-6xl animate-bounce">🏆</div>
+                    <h3 class="text-2xl font-kids text-slate-800">Luar Biasa! Kamu Hebat!</h3>
+                    <p class="text-slate-600 max-w-md mx-auto">Kamu berhasil menyelesaikan seluruh tantangan tebak situasi sosial dengan sangat bijak!</p>
+                    <div class="bg-indigo-50 inline-block p-4 rounded-2xl border border-indigo-100">
+                        <span class="text-slate-500 text-sm block">Skor Akhir:</span>
+                        <span id="game-final-score" class="text-4xl font-kids text-indigo-600">0</span>
+                    </div>
+                    <div>
+                        <button onclick="restartGame()" class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-6 py-3 rounded-full shadow-md transition duration-200">
+                            Main Lagi 🔄
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= SECTION: KUIS HOTS ================= -->
+        <section id="sec-kuis" class="hidden space-y-6">
+            <div class="bg-white rounded-3xl p-6 md:p-8 shadow-lg max-w-3xl mx-auto border border-indigo-100">
+                <div class="text-center mb-6">
+                    <span class="bg-rose-100 text-rose-800 font-bold text-xs uppercase px-3 py-1 rounded-full">Challenge</span>
+                    <h2 class="text-3xl font-kids text-slate-800 mt-2">🧠 Kuis HOTS (High Order Thinking)</h2>
+                    <p class="text-sm text-slate-500 mt-2">Asah kemampuan berpikir kritismu! Soal-soal ini membutuhkan analisis konteks, hubungan antar-karakter, dan kepekaan situasi sosial.</p>
+                </div>
+
+                <!-- Quiz Progress -->
+                <div class="w-full bg-slate-100 rounded-full h-3 mb-6">
+                    <div id="quiz-progress-bar" class="bg-rose-500 h-3 rounded-full transition-all duration-300" style="width: 20%;"></div>
+                </div>
+
+                <!-- Quiz Main Area -->
+                <div id="quiz-area" class="space-y-6">
+                    <div class="flex justify-between text-xs text-slate-500 font-bold">
+                        <span>SOAL <span id="quiz-current-num">1</span> DARI 5</span>
+                        <span class="text-rose-600">HOTS Challenge</span>
+                    </div>
+
+                    <!-- Question Container -->
+                    <div class="space-y-4">
+                        <div class="bg-slate-50 p-4 md:p-6 rounded-2xl border border-slate-100">
+                            <!-- Scenario text if any -->
+                            <div id="quiz-scenario" class="text-xs md:text-sm text-slate-500 italic mb-3 border-l-4 border-indigo-400 pl-3">
+                                <!-- Scenario -->
+                            </div>
+                            <h3 id="quiz-question" class="text-slate-800 font-semibold text-base md:text-lg leading-relaxed">
+                                <!-- Question text -->
+                            </h3>
+                        </div>
+
+                        <!-- Choices -->
+                        <div id="quiz-choices" class="grid grid-cols-1 gap-3">
+                            <!-- Choice buttons dynamic load -->
+                        </div>
+                    </div>
+
+                    <!-- Quiz Feedback (Explanation) -->
+                    <div id="quiz-explanation-box" class="hidden p-5 rounded-2xl border transition-all duration-300">
+                        <h4 id="quiz-feedback-title" class="font-bold text-base mb-1">Benar! 🎉</h4>
+                        <p id="quiz-explanation-text" class="text-sm leading-relaxed"></p>
+                    </div>
+
+                    <!-- Quiz Action Buttons -->
+                    <div class="flex justify-end">
+                        <button id="btn-next-quiz" onclick="nextQuizQuestion()" class="hidden bg-slate-800 hover:bg-slate-900 text-white font-bold px-6 py-3 rounded-xl shadow transition duration-200">
+                            Pertanyaan Selanjutnya ➡️
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Quiz Results Area -->
+                <div id="quiz-results" class="hidden text-center py-12 space-y-6">
+                    <div class="text-6xl">🎯</div>
+                    <h3 class="text-2xl font-kids text-slate-800">Hasil Evaluasi Kuis</h3>
+                    <p class="text-slate-600 max-w-md mx-auto" id="quiz-result-evaluation">Analisis jawabanmu menunjukkan kamu sudah sangat memahami norma kesopanan berkomunikasi!</p>
+                    
+                    <div class="flex justify-center gap-6">
+                        <div class="bg-rose-50 p-4 rounded-2xl border border-rose-100 w-32">
+                            <span class="text-slate-500 text-xs block">Skor Kamu:</span>
+                            <span id="quiz-final-score" class="text-3xl font-kids text-rose-600">0</span>
+                        </div>
+                        <div class="bg-emerald-50 p-4 rounded-2xl border border-emerald-100 w-32">
+                            <span class="text-slate-500 text-xs block">Benar:</span>
+                            <span id="quiz-correct-count" class="text-3xl font-kids text-emerald-600">0/5</span>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-center gap-4">
+                        <button onclick="restartQuiz()" class="bg-rose-500 hover:bg-rose-600 text-white font-bold px-6 py-3 rounded-full shadow-md transition duration-200">
+                            Ulangi Kuis 🔄
+                        </button>
+                        <button onclick="switchSection('materi')" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold px-6 py-3 rounded-full shadow-sm transition duration-200">
+                            Review Materi 📚
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 text-center text-slate-500 text-sm">
+            <p class="font-semibold text-slate-700">&copy; 2026 English Fun Zone - Interactive Learning Media</p>
+            <p class="text-xs mt-1 text-slate-400">Didesain khusus untuk pembelajaran interaktif Bahasa Inggris SMP Kelas VII kurikulum merdeka.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Logic for App -->
+    <script>
+        // Data Materi Pembelajaran
+        const materiData = {
+            greeting: {
+                title: "Greeting (Menyapa)",
+                icon: "👋",
+                color: "emerald",
+                intro: "Greeting adalah cara kita menyapa atau memberi salam kepada orang lain saat bertemu. Dalam bahasa Inggris, kita membaginya menjadi dua situasi: <strong>Formal</strong> (Sopan/Resmi) dan <strong>Informal</strong> (Santai/Akrab).",
+                keyRules: [
+                    "Gunakan <strong>Formal Greeting</strong> kepada guru, orang tua, orang yang lebih tua, atau orang yang baru dikenal.",
+                    "Gunakan <strong>Informal Greeting</strong> kepada teman sebaya, sahabat dekat, atau adik kelas."
+                ],
+                expressions: [
+                    { expression: "Good morning", response: "Good morning", type: "Formal", meaning: "Selamat pagi (00.00 s.d 12.00)" },
+                    { expression: "Good afternoon", response: "Good afternoon", type: "Formal", meaning: "Selamat siang/sore (12.00 s.d 18.00)" },
+                    { expression: "Good evening", response: "Good evening", type: "Formal", meaning: "Selamat sore/malam (18.00 s.d tengah malam)" },
+                    { expression: "How do you do?", response: "How do you do?", type: "Formal (Sangat resmi)", meaning: "Senang bertemu Anda (dipakai hanya saat pertamakali jumpa)" },
+                    { expression: "How are you?", response: "I am fine, thank you / I'm very well", type: "Formal", meaning: "Bagaimana kabarmu?" },
+                    { expression: "Hello! / Hi!", response: "Hi! / Hello!", type: "Informal", meaning: "Halo! / Hai!" },
+                    { expression: "What's up? / How's it going?", response: "Not much, I'm good / Great!", type: "Informal", meaning: "Ada apa? / Bagaimana kabarmu?" }
+                ],
+                dialogue: {
+                    situation: "Beni bertemu dengan Ibu Linda (gurunya) di koridor sekolah pada pagi hari pukul 07.15 WIB.",
+                    cast: ["Beni", "Mrs. Linda"],
+                    lines: [
+                        { speaker: "Beni", text: "Good morning, Mrs. Linda. How are you today?", highlight: true },
+                        { speaker: "Mrs. Linda", text: "Good morning, Beni. I am very well, thank you. And how are you?", highlight: false },
+                        { speaker: "Beni", text: "I am fine too, ma'am. Thank you.", highlight: false }
+                    ]
+                }
+            },
+            leave: {
+                title: "Leave-taking (Berpamitan)",
+                icon: "🏃‍♂️",
+                color: "sky",
+                intro: "Leave-taking adalah ungkapan yang digunakan untuk mengakhiri pembicaraan atau berpamitan ketika akan berpisah dengan seseorang.",
+                keyRules: [
+                    "Jangan lupa memberikan alasan singkat yang sopan sebelum berpamitan jika sedang mengobrol serius.",
+                    "Ungkapan <strong>Good night</strong> digunakan sebagai ucapan berpamitan saat ingin tidur atau berpisah di larut malam, bukan untuk menyapa!"
+                ],
+                expressions: [
+                    { expression: "Goodbye", response: "Goodbye", type: "Formal", meaning: "Selamat tinggal" },
+                    { expression: "Good night", response: "Good night / Sweet dreams", type: "Formal (Waktu Tidur)", meaning: "Selamat tidur / Selamat malam" },
+                    { expression: "Nice to meet you", response: "Nice to meet you, too", type: "Formal", meaning: "Senang bertemu denganmu (saat berpisah)" },
+                    { expression: "See you later / See you tomorrow", response: "See you / Bye-bye", type: "Informal", meaning: "Sampai jumpa nanti / besok" },
+                    { expression: "I must go now / I'd better get going", response: "Sure, take care! / See ya", type: "Informal", meaning: "Saya harus pergi sekarang" }
+                ],
+                dialogue: {
+                    situation: "Roni sedang mengobrol dengan Edo, lalu Roni teringat bahwa ibunya sedang menunggu di toko kelontong.",
+                    cast: ["Roni", "Edo"],
+                    lines: [
+                        { speaker: "Roni", text: "Edo, I'm so sorry, but I think I must go now. My mom is waiting for me at the store.", highlight: true },
+                        { speaker: "Edo", text: "Oh, is she? No problem, Roni. You should go then.", highlight: false },
+                        { speaker: "Roni", text: "Thanks, Edo. See you tomorrow at school!", highlight: true },
+                        { speaker: "Edo", text: "See you, Roni! Take care!", highlight: false }
+                    ]
+                }
+            },
+            gratitude: {
+                title: "Gratitude (Berterima Kasih)",
+                icon: "💖",
+                color: "amber",
+                intro: "Gratitude adalah ungkapan terima kasih yang diucapkan ketika kita mendapat bantuan, hadiah, pujian, atau jasa baik dari orang lain.",
+                keyRules: [
+                    "Ucapkan dengan senyuman dan tulus agar orang yang membantu kita merasa dihargai.",
+                    "Pastikan memilih respons yang tepat, tidak melulu memakai 'You're welcome', bisa juga 'My pleasure' atau 'Don't mention it'."
+                ],
+                expressions: [
+                    { expression: "Thank you very much / Thank you", response: "You are welcome", type: "Formal", meaning: "Terima kasih banyak" },
+                    { expression: "I really appreciate your help", response: "With pleasure / My pleasure", type: "Formal", meaning: "Saya sangat mengapresiasi bantuanmu" },
+                    { expression: "Thanks a lot!", response: "No problem! / Any time!", type: "Informal", meaning: "Terima kasih banyak!" },
+                    { expression: "Thanks for the gift", response: "Don't mention it / Glad you like it", type: "Informal/Formal", meaning: "Terima kasih atas hadiahnya" }
+                ],
+                dialogue: {
+                    situation: "Siti mengalami kesulitan membawa tumpukan buku yang tebal. Doni datang membantu membawakan sebagian buku tersebut.",
+                    cast: ["Siti", "Doni"],
+                    lines: [
+                        { speaker: "Siti", text: "Doni, thank you so much for helping me carry these books. They are very heavy.", highlight: true },
+                        { speaker: "Doni", text: "You are most welcome, Siti. Don't mention it. I'm happy to help.", highlight: false }
+                    ]
+                }
+            },
+            apology: {
+                title: "Apology (Meminta Maaf)",
+                icon: "🙏",
+                color: "rose",
+                intro: "Apology digunakan ketika kita melakukan kesalahan, merugikan orang lain, menolak tawaran dengan sopan, atau saat merasa bersalah.",
+                keyRules: [
+                    "Meminta maaf sebaiknya diiringi dengan usaha untuk memperbaiki kesalahan (reparasi).",
+                    "Gunakan nada bicara yang lembut dan sungguh-sungguh."
+                ],
+                expressions: [
+                    { expression: "Please forgive me for... / I apologize for my mistake", response: "That's quite alright / Please don't worry about it", type: "Formal", meaning: "Tolong maafkan saya atas... / Saya minta maaf atas kesalahan saya" },
+                    { expression: "I am extremely sorry", response: "Forget about it / It's fine", type: "Formal/Informal", meaning: "Saya sungguh sangat meminta maaf" },
+                    { expression: "Sorry / I'm sorry", response: "It's okay / Never mind / No worries", type: "Informal", meaning: "Maaf / Saya minta maaf" },
+                    { expression: "Oops, my bad", response: "That's fine", type: "Slang/Sangat Informal", meaning: "Ups, salahku (hanya untuk kesalahan kecil sekali)" }
+                ],
+                dialogue: {
+                    situation: "Lina tidak sengaja menjatuhkan botol minum milik Kevin hingga airnya tumpah ke lantai kelas.",
+                    cast: ["Lina", "Kevin"],
+                    lines: [
+                        { speaker: "Lina", text: "Oh my goodness! Kevin, I am so sorry! I accidentally knocked over your water bottle.", highlight: true },
+                        { speaker: "Kevin", text: "It's okay, Lina. No harm done. Let's just wipe the water before anyone slips.", highlight: false },
+                        { speaker: "Lina", text: "Thank you for understanding, Kevin. Let me fetch the mop and clean this up right away.", highlight: true }
+                    ]
+                }
+            }
+        };
+
+        // Data Game Tebak Situasi
+        const gameData = [
+            {
+                level: 1,
+                visual: "🏫",
+                situation: "Kamu baru saja sampai di gerbang sekolah jam 06.45 pagi. Tiba-tiba kamu berpapasan langsung dengan Kepala Sekolah yang sedang menyambut siswa. Apa yang sebaiknya kamu katakan?",
+                options: [
+                    { text: "\"What's up, Principal? Fine morning, huh?\"", isCorrect: false, feedback: "Terlalu santai/informal untuk diucapkan kepada Kepala Sekolah!" },
+                    { text: "\"Good morning, Sir. How are you this morning?\"", isCorrect: true, feedback: "Sempurna! Sangat sopan, menggunakan formal greeting sesuai tingkat jabatan beliau." },
+                    { text: "\"Goodbye Sir, see you in the classroom!\"", isCorrect: false, feedback: "Lho, kamu kan baru bertemu! Jangan berpamitan sebelum menyapa." }
+                ]
+            },
+            {
+                level: 2,
+                visual: "🍰",
+                situation: "Teman sebangkumu membawa kue cokelat lezat buatan ibunya ke kelas. Dia membagikan potongan paling besar khusus untukmu karena kamu kemarin membantunya belajar. Kalimat mana yang paling pas mengekspresikan perasaanmu?",
+                options: [
+                    { text: "\"Thanks a lot, buddy! This cake looks amazing, and I really appreciate it!\"", isCorrect: true, feedback: "Hebat! Kamu mengekspresikan terima kasih (Gratitude) dengan hangat dan akrab kepada teman sebaya." },
+                    { text: "\"I apologize for this cake, it is so sweet.\"", isCorrect: false, feedback: "Meminta maaf (Apology) di sini tidak cocok karena dia memberimu hadiah baik." },
+                    { text: "\"Never mind. Put it on my desk.\"", isCorrect: false, feedback: "Jawaban ini terkesan dingin dan kurang sopan untuk seseorang yang baru berbuat baik." }
+                ]
+            },
+            {
+                level: 3,
+                visual: "🎨",
+                situation: "Kamu tidak sengaja menumpahkan segelas air ke atas buku gambar milik sahabatmu, padahal dia telah melukisnya selama berjam-jam. Sahabatmu terlihat sangat sedih. Apa yang harus kamu lakukan dan katakan?",
+                options: [
+                    { text: "\"Oops, my bad! But anyway, see you tomorrow!\"", isCorrect: false, feedback: "Sangat tidak peka! Menganggap enteng kesalahan besar dan langsung berpamitan adalah hal yang kasar." },
+                    { text: "\"Don't worry about it, you can paint a new one tonight.\"", isCorrect: false, feedback: "Ini terdengar seperti memerintah dan meminimalkan kerugian sahabatmu." },
+                    { text: "\"I am terribly sorry for ruining your drawing. Please let me buy you a new drawing book and help you sketch it again.\"", isCorrect: true, feedback: "Luar biasa! Kamu meminta maaf secara mendalam (Apology) dan menunjukkan tanggung jawab (reparasi) atas kesalahanmu." }
+                ]
+            }
+        ];
+
+        // Data Kuis HOTS
+        const quizQuestions = [
+            {
+                scenario: "Situation: At 9:00 PM, Rara is leaving her friend Dina's house after a group study. Rara wants to say goodbye to Dina.",
+                question: "Which expression is the most contextual for Rara to say?",
+                choices: [
+                    { text: "A. Good evening, Dina. Have a nice sleep!", isCorrect: false },
+                    { text: "B. Goodbye, Dina. Thank you for the dinner. Good night!", isCorrect: true },
+                    { text: "C. Hello Dina, nice to meet you here.", isCorrect: false },
+                    { text: "D. How do you do, Dina? I must sleep now.", isCorrect: false }
+                ],
+                explanation: "Karena situasinya terjadi malam hari (9.00 PM) dan Rara ingin pulang/berpisah, maka 'Goodbye' yang disertai 'Good night' adalah kombinasi yang sangat kontekstual karena 'Good night' diucapkan saat berpisah di malam hari."
+            },
+            {
+                scenario: "Situation: Mr. Joko helps his neighbor, a 13-year-old boy named Adi, repair his broken bicycle chain. Adi wants to express his deep appreciation.",
+                question: "As a polite younger boy, how should Adi respond to Mr. Joko's help?",
+                choices: [
+                    { text: "A. \"Thanks, Joko! High five!\"", isCorrect: false },
+                    { text: "B. \"I am very well, Sir. Thank you anyway.\"", isCorrect: false },
+                    { text: "C. \"I really appreciate your kind help, Mr. Joko. Thank you very much.\"", isCorrect: true },
+                    { text: "D. \"Please forgive me for your trouble, Mr. Joko.\"", isCorrect: false }
+                ],
+                explanation: "Adi adalah anak berusia 13 tahun (SMP) dan Pak Joko adalah tetangganya yang lebih dewasa. Pilihan C menggunakan bahasa formal, sopan, dan menyebut nama kehormatan 'Mr. Joko' sebagai wujud rasa hormat."
+            },
+            {
+                scenario: "Situation: You forgot to bring back the English textbook that you borrowed from the school librarian, Mrs. Hapsari, last week. You need to tell her.",
+                question: "Which apology shows both politeness and a responsible solution?",
+                choices: [
+                    { text: "A. \"I'm sorry, Mrs. Hapsari. I forgot the book. No problem, right?\"", isCorrect: false },
+                    { text: "B. \"I apologize, Ma'am. I forgot to bring your book today. I will bring it tomorrow morning, I promise.\"", isCorrect: true },
+                    { text: "C. \"Oops! I lost the book. Please buy a new one.\"", isCorrect: false },
+                    { text: "D. \"My bad, Ma'am. I don't remember where I put it.\"", isCorrect: false }
+                ],
+                explanation: "Meminta maaf yang beretika (terutama kepada petugas sekolah/guru) harus sopan ('I apologize, Ma'am') dan menawarkan komitmen solusi yang jelas ('I will bring it tomorrow morning')."
+            },
+            {
+                scenario: "Dialogue analysis:\nTeacher: 'Santi, did you write this beautiful poem yourself?'\nSanti: 'Yes, Ma'am. Thank you.'\nTeacher: 'It is a brilliant masterpiece. Keep up the good work.'",
+                question: "What is the social function of Santi's expression 'Thank you' in the dialogue?",
+                choices: [
+                    { text: "A. To say goodbye to her teacher.", isCorrect: false },
+                    { text: "B. To apologize for her bad writing.", isCorrect: false },
+                    { text: "C. To respond to her teacher's compliment/praise.", isCorrect: true },
+                    { text: "D. To greet her teacher in the morning.", isCorrect: false }
+                ],
+                explanation: "'Thank you' di sini berfungsi untuk merespons pujian (compliment) dari sang guru yang memuji puisi buatannya sebagai 'brilliant masterpiece'."
+            },
+            {
+                scenario: "Situation: Gilang is typing on his phone while walking and accidentally bumps into an elderly woman, making her groceries fall.",
+                question: "What is the MOST appropriate action and sequence of words for Gilang to do?",
+                choices: [
+                    { text: "A. Walk away quickly before anyone notices and pretend nothing happened.", isCorrect: false },
+                    { text: "B. Say 'Sorry, Grandma' and continue typing on his phone while leaving.", isCorrect: false },
+                    { text: "C. Help her pick up the groceries, bow slightly, and say 'I am deeply sorry, Ma'am. I wasn't looking at my path.'", isCorrect: true },
+                    { text: "D. Ask the grandmother to be more careful next time because he was busy.", isCorrect: false }
+                ],
+                explanation: "Soal HOTS tindakan sosial: Sikap beretika membutuhkan integrasi perbuatan (membantu merapikan belanjaan) dan kata-kata maaf tulus ('I am deeply sorry') yang mengakui kesalahan diri sendiri secara sopan kepada orang yang lebih tua."
+            }
+        ];
+
+        // State variables
+        let activeSection = 'home';
+        let activeMateri = 'greeting';
+        let gameScore = 0;
+        let gameLevel = 1;
+        let quizCurrentIndex = 0;
+        let quizScore = 0;
+        let quizAnswersLog = []; // track user answers
+
+        // Switch Main Sections
+        function switchSection(secName) {
+            document.getElementById('sec-home').classList.add('hidden');
+            document.getElementById('sec-materi').classList.add('hidden');
+            document.getElementById('sec-game').classList.add('hidden');
+            document.getElementById('sec-kuis').classList.add('hidden');
+
+            document.getElementById(`sec-${secName}`).classList.remove('hidden');
+            
+            // Remove active style from all nav buttons
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('bg-indigo-600', 'text-white', 'hover:bg-indigo-700');
+                btn.classList.add('text-slate-700', 'hover:bg-indigo-100');
+            });
+
+            // Add active style to current nav
+            const activeBtn = document.getElementById(`nav-${secName}`);
+            if (activeBtn) {
+                activeBtn.classList.remove('text-slate-700', 'hover:bg-indigo-100');
+                activeBtn.classList.add('bg-indigo-600', 'text-white', 'hover:bg-indigo-700');
+            }
+
+            activeSection = secName;
+
+            // Trigger init jika masuk menu tertentu
+            if (secName === 'materi') {
+                openMateri(activeMateri);
+            } else if (secName === 'game') {
+                initGame();
+            } else if (secName === 'kuis') {
+                initQuiz();
+            }
+        }
+
+        // Render tab Materi
+        function openMateri(materiKey) {
+            activeMateri = materiKey;
+            switchSection('materi');
+
+            // Update Tab Style
+            document.querySelectorAll('.materi-tab').forEach(tab => {
+                tab.className = "materi-tab px-5 py-3 rounded-full font-bold text-sm shadow transition duration-200 bg-slate-100 text-slate-700 hover:bg-slate-200";
+            });
+
+            const currentTab = document.getElementById(`tab-${materiKey}`);
+            let themeColor = 'indigo';
+            let bgActive = 'bg-indigo-600 text-white';
+
+            if (materiKey === 'greeting') {
+                themeColor = 'emerald';
+                bgActive = 'bg-emerald-600 text-white';
+            } else if (materiKey === 'leave') {
+                themeColor = 'sky';
+                bgActive = 'bg-sky-600 text-white';
+            } else if (materiKey === 'gratitude') {
+                themeColor = 'amber';
+                bgActive = 'bg-amber-600 text-white';
+            } else if (materiKey === 'apology') {
+                themeColor = 'rose';
+                bgActive = 'bg-rose-600 text-white';
+            }
+
+            currentTab.className = `materi-tab px-5 py-3 rounded-full font-bold text-sm shadow transition duration-200 ${bgActive}`;
+
+            const data = materiData[materiKey];
+            
+            // Generate list ekspresi HTML
+            let expressionsHTML = '';
+            data.expressions.forEach((item, index) => {
+                expressionsHTML += `
+                    <tr class="hover:bg-slate-50 transition border-b border-slate-100 text-sm">
+                        <td class="py-3 px-4 font-semibold text-slate-800">${item.expression}</td>
+                        <td class="py-3 px-4 text-indigo-600 font-medium">${item.response}</td>
+                        <td class="py-3 px-4">
+                            <span class="px-2.5 py-1 rounded-full text-xs font-semibold ${item.type.includes('Formal') ? 'bg-indigo-100 text-indigo-800' : 'bg-pink-100 text-pink-800'}">
+                                ${item.type}
+                            </span>
+                        </td>
+                        <td class="py-3 px-4 text-slate-500 text-xs italic">${item.meaning}</td>
+                    </tr>
+                `;
+            });
+
+            // Generate dialogue bubbles
+            let dialogueHTML = '';
+            data.dialogue.lines.forEach((line) => {
+                const isLeft = line.speaker === data.dialogue.cast[0];
+                dialogueHTML += `
+                    <div class="flex flex-col ${isLeft ? 'items-start' : 'items-end'} mb-4">
+                        <span class="text-xs font-bold text-slate-400 mb-1">${line.speaker}</span>
+                        <div class="max-w-[80%] rounded-2xl p-4 shadow-sm ${
+                            isLeft 
+                            ? 'bg-gradient-to-br from-slate-100 to-slate-200 text-slate-800 rounded-tl-none' 
+                            : 'bg-gradient-to-br from-indigo-500 to-purple-600 text-white rounded-tr-none'
+                        } ${line.highlight ? 'ring-4 ring-yellow-400 animate-pulse' : ''}">
+                            <p class="text-sm md:text-base font-medium">${line.text}</p>
+                        </div>
+                    </div>
+                `;
+            });
+
+            // Generate Rules HTML
+            let rulesHTML = '';
+            data.keyRules.forEach(rule => {
+                rulesHTML += `<li class="text-sm text-slate-600 list-disc ml-5 leading-relaxed mb-2">${rule}</li>`;
+            });
+
+            // Set content HTML
+            const contentContainer = document.getElementById('materi-content');
+            contentContainer.innerHTML = `
+                <div class="space-y-8">
+                    <!-- Header Materi -->
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b pb-6 border-slate-100">
+                        <div class="flex items-center gap-4">
+                            <div class="text-5xl">${data.icon}</div>
+                            <div>
+                                <h1 class="text-2xl md:text-3xl font-kids text-slate-800">${data.title}</h1>
+                                <p class="text-xs md:text-sm text-slate-500 mt-1">Materi Bahasa Inggris Kelas VII SMP</p>
+                            </div>
+                        </div>
+                        <div class="bg-indigo-50 px-4 py-2 rounded-xl text-xs md:text-sm text-indigo-700 font-medium max-w-sm">
+                            💡 Klik gelembung dialog berwarna kuning di bawah untuk melihat contoh ekspresi kunci!
+                        </div>
+                    </div>
+
+                    <!-- Intro & Rules -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                            <h3 class="font-bold text-slate-700 text-lg mb-3">Apa itu ${data.title}?</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">${data.intro}</p>
+                        </div>
+                        <div class="bg-indigo-50/50 p-6 rounded-2xl border border-indigo-100">
+                            <h3 class="font-bold text-indigo-900 text-lg mb-3">Aturan Penting & Tips 💡</h3>
+                            <ul class="space-y-1">
+                                ${rulesHTML}
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Expression Table -->
+                    <div>
+                        <h3 class="font-kids text-xl text-slate-800 mb-4 flex items-center gap-2">
+                            <span>📋</span> Tabel Ungkapan (Expressions)
+                        </h3>
+                        <div class="overflow-x-auto rounded-2xl border border-slate-100 shadow-sm">
+                            <table class="min-w-full text-left bg-white">
+                                <thead class="bg-slate-800 text-white text-xs uppercase font-bold">
+                                    <tr>
+                                        <th class="py-3.5 px-4">Expression (Ungkapan)</th>
+                                        <th class="py-3.5 px-4">Response (Jawaban)</th>
+                                        <th class="py-3.5 px-4">Kategori</th>
+                                        <th class="py-3.5 px-4">Arti</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    ${expressionsHTML}
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Dialogue Section -->
+                    <div class="bg-slate-50 rounded-3xl p-6 border border-slate-100">
+                        <div class="mb-6">
+                            <h3 class="font-kids text-xl text-slate-800 flex items-center gap-2">
+                                <span>💬</span> Contoh Dialog Interaktif
+                            </h3>
+                            <p class="text-xs text-slate-500 mt-1 italic"><strong>Situasi:</strong> ${data.dialogue.situation}</p>
+                        </div>
+
+                        <!-- Dialogue Playground -->
+                        <div class="max-w-xl mx-auto bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
+                            ${dialogueHTML}
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // ================= GAME LOGIC =================
+
+        function initGame() {
+            gameScore = 0;
+            gameLevel = 1;
+            document.getElementById('game-container').classList.remove('hidden');
+            document.getElementById('game-complete').classList.add('hidden');
+            loadGameLevel();
+        }
+
+        function loadGameLevel() {
+            const currentLevelData = gameData[gameLevel - 1];
+            document.getElementById('game-level').textContent = `${gameLevel}/${gameData.length}`;
+            document.getElementById('game-score').textContent = gameScore;
+            document.getElementById('game-visual').textContent = currentLevelData.visual;
+            document.getElementById('game-situation').textContent = currentLevelData.situation;
+
+            const optionsContainer = document.getElementById('game-options');
+            optionsContainer.innerHTML = '';
+
+            const feedbackArea = document.getElementById('game-feedback');
+            feedbackArea.className = "hidden p-4 rounded-xl text-center font-semibold text-sm transition-all duration-300";
+            feedbackArea.textContent = "";
+
+            document.getElementById('btn-next-game').classList.add('hidden');
+
+            currentLevelData.options.forEach((opt, idx) => {
+                const button = document.createElement('button');
+                button.className = "game-opt-btn bg-white hover:bg-indigo-50 text-left p-4 rounded-xl border-2 border-slate-200 hover:border-indigo-400 font-medium text-sm md:text-base text-slate-700 transition duration-150 shadow-sm flex items-center justify-between";
+                button.innerHTML = `
+                    <span>${opt.text}</span>
+                    <span class="text-indigo-300 group-hover:text-indigo-600">➡️</span>
+                `;
+                button.onclick = () => selectGameOption(idx);
+                optionsContainer.appendChild(button);
+            });
+        }
+
+        function selectGameOption(index) {
+            const currentLevelData = gameData[gameLevel - 1];
+            const selectedOpt = currentLevelData.options[index];
+            const feedbackArea = document.getElementById('game-feedback');
+            
+            // Disable all option buttons
+            document.querySelectorAll('.game-opt-btn').forEach(btn => {
+                btn.disabled = true;
+                btn.classList.add('opacity-60', 'cursor-not-allowed');
+            });
+
+            // Highlight Correct vs Incorrect
+            const buttons = document.querySelectorAll('.game-opt-btn');
+            
+            if (selectedOpt.isCorrect) {
+                gameScore += 100;
+                document.getElementById('game-score').textContent = gameScore;
+                
+                buttons[index].className = "game-opt-btn bg-emerald-50 text-left p-4 rounded-xl border-2 border-emerald-500 font-semibold text-emerald-800 shadow-sm flex items-center justify-between";
+                
+                feedbackArea.className = "p-4 rounded-xl text-center font-semibold text-sm bg-emerald-100 text-emerald-800 block";
+                feedbackArea.innerHTML = `✨ <strong>Luar Biasa Benar!</strong> <br> ${selectedOpt.feedback}`;
+            } else {
+                buttons[index].className = "game-opt-btn bg-rose-50 text-left p-4 rounded-xl border-2 border-rose-400 font-semibold text-rose-800 shadow-sm flex items-center justify-between";
+                
+                // Cari index yang benar untuk ditunjukkan
+                const correctIdx = currentLevelData.options.findIndex(o => o.isCorrect);
+                buttons[correctIdx].className = "game-opt-btn bg-emerald-50 text-left p-4 rounded-xl border-2 border-emerald-500 font-semibold text-emerald-800 shadow-sm flex items-center justify-between";
+
+                feedbackArea.className = "p-4 rounded-xl text-center font-semibold text-sm bg-rose-100 text-rose-800 block";
+                feedbackArea.innerHTML = `❌ <strong>Kurang Tepat!</strong> <br> ${selectedOpt.feedback}`;
+            }
+
+            document.getElementById('btn-next-game').classList.remove('hidden');
+        }
+
+        function nextGameLevel() {
+            if (gameLevel < gameData.length) {
+                gameLevel++;
+                loadGameLevel();
+            } else {
+                // Game Selesai
+                document.getElementById('game-container').classList.add('hidden');
+                document.getElementById('game-complete').classList.remove('hidden');
+                document.getElementById('game-final-score').textContent = gameScore;
+            }
+        }
+
+        function restartGame() {
+            initGame();
+        }
+
+        // ================= KUIS HOTS LOGIC =================
+
+        function initQuiz() {
+            quizCurrentIndex = 0;
+            quizScore = 0;
+            quizAnswersLog = [];
+            document.getElementById('quiz-area').classList.remove('hidden');
+            document.getElementById('quiz-results').classList.add('hidden');
+            loadQuizQuestion();
+        }
+
+        function loadQuizQuestion() {
+            const currentQ = quizQuestions[quizCurrentIndex];
+            
+            // Progress bar
+            const progressPercent = ((quizCurrentIndex + 1) / quizQuestions.length) * 100;
+            document.getElementById('quiz-progress-bar').style.width = `${progressPercent}%`;
+
+            document.getElementById('quiz-current-num').textContent = quizCurrentIndex + 1;
+            document.getElementById('quiz-scenario').textContent = currentQ.scenario;
+            document.getElementById('quiz-question').textContent = currentQ.question;
+
+            // Clear feedback box
+            const feedbackBox = document.getElementById('quiz-explanation-box');
+            feedbackBox.classList.add('hidden');
+
+            document.getElementById('btn-next-quiz').classList.add('hidden');
+
+            const choicesContainer = document.getElementById('quiz-choices');
+            choicesContainer.innerHTML = '';
+
+            currentQ.choices.forEach((choice, index) => {
+                const btn = document.createElement('button');
+                btn.className = "quiz-choice-btn text-left p-4 rounded-2xl bg-white border-2 border-slate-200 hover:border-rose-400 font-medium text-slate-700 hover:bg-rose-50/30 transition duration-150 shadow-sm";
+                btn.textContent = choice.text;
+                btn.onclick = () => selectQuizChoice(index);
+                choicesContainer.appendChild(btn);
+            });
+        }
+
+        function selectQuizChoice(choiceIndex) {
+            const currentQ = quizQuestions[quizCurrentIndex];
+            const selectedChoice = currentQ.choices[choiceIndex];
+
+            // Disable all choice buttons
+            document.querySelectorAll('.quiz-choice-btn').forEach(btn => {
+                btn.disabled = true;
+                btn.classList.add('opacity-60', 'cursor-not-allowed');
+            });
+
+            const buttons = document.querySelectorAll('.quiz-choice-btn');
+            const feedbackBox = document.getElementById('quiz-explanation-box');
+            const feedbackTitle = document.getElementById('quiz-feedback-title');
+            const feedbackText = document.getElementById('quiz-explanation-text');
+
+            if (selectedChoice.isCorrect) {
+                quizScore += 20; // 5 soal x 20 = 100 max
+                buttons[choiceIndex].className = "quiz-choice-btn text-left p-4 rounded-2xl bg-emerald-50 border-2 border-emerald-500 font-semibold text-emerald-800 shadow-sm";
+                
+                feedbackBox.className = "p-5 rounded-2xl border bg-emerald-50 border-emerald-200 block";
+                feedbackTitle.className = "font-bold text-base text-emerald-800 mb-1";
+                feedbackTitle.textContent = "Benar sekali! 🎉";
+            } else {
+                buttons[choiceIndex].className = "quiz-choice-btn text-left p-4 rounded-2xl bg-rose-50 border-2 border-rose-500 font-semibold text-rose-800 shadow-sm";
+                
+                // Cari index jawaban benar
+                const correctIndex = currentQ.choices.findIndex(c => c.isCorrect);
+                buttons[correctIndex].className = "quiz-choice-btn text-left p-4 rounded-2xl bg-emerald-50 border-2 border-emerald-500 font-semibold text-emerald-800 shadow-sm";
+
+                feedbackBox.className = "p-5 rounded-2xl border bg-rose-50 border-rose-200 block";
+                feedbackTitle.className = "font-bold text-base text-rose-800 mb-1";
+                feedbackTitle.textContent = "Oops, Jawaban Kurang Tepat! 💡";
+            }
+
+            feedbackText.textContent = currentQ.explanation;
+            document.getElementById('btn-next-quiz').classList.remove('hidden');
+        }
+
+        function nextQuizQuestion() {
+            if (quizCurrentIndex < quizQuestions.length - 1) {
+                quizCurrentIndex++;
+                loadQuizQuestion();
+            } else {
+                // Tampilkan hasil akhir
+                document.getElementById('quiz-area').classList.add('hidden');
+                document.getElementById('quiz-results').classList.remove('hidden');
+
+                document.getElementById('quiz-final-score').textContent = quizScore;
+                document.getElementById('quiz-correct-count').textContent = `${quizScore / 20}/5`;
+
+                const evaluationText = document.getElementById('quiz-result-evaluation');
+                if (quizScore === 100) {
+                    evaluationText.textContent = "Sempurna! Kamu memiliki pemahaman sosial tingkat tinggi (HOTS) dan sangat peka terhadap cara berkomunikasi dalam bahasa Inggris secara bijak dan sopan! 🏆";
+                } else if (quizScore >= 60) {
+                    evaluationText.textContent = "Kerja bagus! Kamu sudah memahami konsep-konsep kesopanan dengan baik, hanya perlu sedikit ketelitian dalam meneliti latar belakang situasi sosial. 🌟";
+                } else {
+                    evaluationText.textContent = "Belajar lagi yuk! Silakan baca ulang modul materi untuk lebih mendalami perbedaan cara menyapa, meminta maaf, berterima kasih, dan berpamitan. Semangat! 💪";
+                }
+            }
+        }
+
+        function restartQuiz() {
+            initQuiz();
+        }
+
+        // Window Onload, tampilkan Beranda secara default
+        window.onload = () => {
+            switchSection('home');
+        };
+    </script>
+</body>
+</html>
